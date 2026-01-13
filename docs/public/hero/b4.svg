@@ -1,0 +1,47 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B5CF6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7C3AED;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="400" height="300" rx="16" fill="url(#bg4)"/>
+
+  <!-- 标题 -->
+  <text x="200" y="35" text-anchor="middle" font-family="system-ui" font-size="24" font-weight="700" fill="white">软件工程篇</text>
+  <text x="200" y="55" text-anchor="middle" font-family="system-ui" font-size="14" fill="rgba(255,255,255,0.8)">系统开发 · 项目管理 · 数据流图</text>
+
+  <!-- 开发流程 - 调整位置和间距 -->
+  <g transform="translate(200, 85)">
+    <!-- 需求分析 -->
+    <rect width="140" height="30" x="-70" y="0" rx="8" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="2"/>
+    <text x="0" y="20" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="600" fill="white">需求分析</text>
+
+    <!-- 简单的向下指示 -->
+    <circle cx="0" cy="45" r="2" fill="white" opacity="0.8"/>
+    <circle cx="0" cy="52" r="2" fill="white" opacity="0.6"/>
+    <circle cx="0" cy="59" r="2" fill="white" opacity="0.4"/>
+
+    <!-- 系统设计 -->
+    <rect width="140" height="30" x="-70" y="70" rx="8" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="2"/>
+    <text x="0" y="90" text-anchor="middle" font-family="system-ui" font-size="13" font-weight="600" fill="white">系统设计</text>
+  </g>
+
+  <!-- 左侧：项目管理图标 -->
+  <g transform="translate(100, 200)">
+    <circle cx="0" cy="0" r="18" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="2"/>
+    <text x="0" y="4" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="600" fill="white">PERT</text>
+  </g>
+
+  <!-- 右侧：数据流图图标 -->
+  <g transform="translate(300, 200)">
+    <circle cx="0" cy="0" r="18" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="2"/>
+    <text x="0" y="4" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="600" fill="white">DFD</text>
+  </g>
+
+  <!-- 底部信息 - 调整位置避免重叠 -->
+  <text x="200" y="250" text-anchor="middle" font-family="system-ui" font-size="18" font-weight="600" fill="white">40课时</text>
+  <text x="200" y="270" text-anchor="middle" font-family="system-ui" font-size="12" fill="rgba(255,255,255,0.8)">工程化开发方法</text>
+</svg>

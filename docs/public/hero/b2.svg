@@ -1,0 +1,49 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#10B981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#059669;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="400" height="300" rx="16" fill="url(#bg2)"/>
+
+  <!-- 标题 -->
+  <text x="200" y="40" text-anchor="middle" font-family="system-ui" font-size="24" font-weight="700" fill="white">面向对象篇</text>
+  <text x="200" y="65" text-anchor="middle" font-family="system-ui" font-size="14" fill="rgba(255,255,255,0.8)">OOP · UML建模 · 设计模式</text>
+
+  <!-- UML类图示意 -->
+  <g transform="translate(150, 90)">
+    <rect width="100" height="80" rx="4" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="2"/>
+    <text x="50" y="20" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="600" fill="white">Class</text>
+    <line x1="10" y1="30" x2="90" y2="30" stroke="white" stroke-width="1"/>
+    <text x="20" y="45" font-family="Monaco" font-size="10" fill="white">+attribute</text>
+    <text x="20" y="60" font-family="Monaco" font-size="10" fill="white">+method()</text>
+  </g>
+
+  <!-- 设计模式图标 -->
+  <g transform="translate(80, 180)">
+    <circle cx="0" cy="0" r="20" fill="rgba(255,255,255,0.2)"/>
+    <text x="0" y="5" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="600" fill="white">单例</text>
+  </g>
+
+  <g transform="translate(160, 180)">
+    <circle cx="0" cy="0" r="20" fill="rgba(255,255,255,0.2)"/>
+    <text x="0" y="5" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="600" fill="white">工厂</text>
+  </g>
+
+  <g transform="translate(240, 180)">
+    <circle cx="0" cy="0" r="20" fill="rgba(255,255,255,0.2)"/>
+    <text x="0" y="5" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="600" fill="white">观察</text>
+  </g>
+
+  <g transform="translate(320, 180)">
+    <circle cx="0" cy="0" r="20" fill="rgba(255,255,255,0.2)"/>
+    <text x="0" y="5" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="600" fill="white">策略</text>
+  </g>
+
+  <!-- 底部信息 -->
+  <text x="200" y="240" text-anchor="middle" font-family="system-ui" font-size="16" font-weight="600" fill="white">36课时</text>
+  <text x="200" y="260" text-anchor="middle" font-family="system-ui" font-size="12" fill="rgba(255,255,255,0.8)">现代开发方法</text>
+</svg>

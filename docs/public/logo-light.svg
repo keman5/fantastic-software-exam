@@ -1,0 +1,13 @@
+<svg width="120" height="40" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景圆角矩形 -->
+  <rect x="2" y="2" width="36" height="36" rx="8" fill="#3B82F6"/>
+
+  <!-- 代码符号 </> -->
+  <path d="M12 12L8 16L12 20" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M28 12L32 16L28 20" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22 10L18 22" stroke="white" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- 文字部分 -->
+  <text x="46" y="17" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1F2937">软考笔记</text>
+  <text x="46" y="30" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="500" fill="#6B7280">Software Designer</text>
+</svg>

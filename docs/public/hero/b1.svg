@@ -1,0 +1,41 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3B82F6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1E40AF;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="400" height="300" rx="16" fill="url(#bg1)"/>
+
+  <!-- 标题 -->
+  <text x="200" y="40" text-anchor="middle" font-family="system-ui" font-size="24" font-weight="700" fill="white">基础理论篇</text>
+  <text x="200" y="65" text-anchor="middle" font-family="system-ui" font-size="14" fill="rgba(255,255,255,0.8)">计算机组成 · 操作系统 · 数据库</text>
+
+  <!-- 计算机图标 -->
+  <g transform="translate(160, 90)">
+    <rect width="80" height="60" rx="4" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="2"/>
+    <rect width="60" height="40" x="10" y="10" rx="2" fill="rgba(255,255,255,0.1)"/>
+    <rect width="20" height="8" x="30" y="65" rx="2" fill="white"/>
+    <rect width="40" height="4" x="20" y="75" rx="2" fill="white"/>
+  </g>
+
+  <!-- 知识点图标 -->
+  <circle cx="120" cy="180" r="25" fill="rgba(255,255,255,0.2)"/>
+  <text x="120" y="185" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="600" fill="white">CPU</text>
+
+  <circle cx="200" cy="180" r="25" fill="rgba(255,255,255,0.2)"/>
+  <text x="200" y="185" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="600" fill="white">OS</text>
+
+  <circle cx="280" cy="180" r="25" fill="rgba(255,255,255,0.2)"/>
+  <text x="280" y="185" text-anchor="middle" font-family="system-ui" font-size="12" font-weight="600" fill="white">DB</text>
+
+  <!-- 连接线 -->
+  <path d="M145 180 L175 180" stroke="white" stroke-width="2" opacity="0.6"/>
+  <path d="M225 180 L255 180" stroke="white" stroke-width="2" opacity="0.6"/>
+
+  <!-- 底部信息 -->
+  <text x="200" y="240" text-anchor="middle" font-family="system-ui" font-size="16" font-weight="600" fill="white">107课时</text>
+  <text x="200" y="260" text-anchor="middle" font-family="system-ui" font-size="12" fill="rgba(255,255,255,0.8)">扎实的理论基础</text>
+</svg>

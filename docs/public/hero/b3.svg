@@ -1,0 +1,45 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F59E0B;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D97706;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="400" height="300" rx="16" fill="url(#bg3)"/>
+
+  <!-- 标题 -->
+  <text x="200" y="40" text-anchor="middle" font-family="system-ui" font-size="24" font-weight="700" fill="white">算法数据结构篇</text>
+  <text x="200" y="65" text-anchor="middle" font-family="system-ui" font-size="14" fill="rgba(255,255,255,0.8)">数据结构 · 算法设计 · 复杂度分析</text>
+
+  <!-- 二叉树示意图 -->
+  <g transform="translate(200, 90)">
+    <circle cx="0" cy="0" r="12" fill="rgba(255,255,255,0.3)" stroke="white" stroke-width="2"/>
+    <text x="0" y="4" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="600" fill="white">A</text>
+
+    <circle cx="-30" cy="40" r="10" fill="rgba(255,255,255,0.3)" stroke="white" stroke-width="2"/>
+    <text x="-30" y="44" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="600" fill="white">B</text>
+
+    <circle cx="30" cy="40" r="10" fill="rgba(255,255,255,0.3)" stroke="white" stroke-width="2"/>
+    <text x="30" y="44" text-anchor="middle" font-family="system-ui" font-size="9" font-weight="600" fill="white">C</text>
+
+    <line x1="-8" y1="8" x2="-22" y2="32" stroke="white" stroke-width="2"/>
+    <line x1="8" y1="8" x2="22" y2="32" stroke="white" stroke-width="2"/>
+  </g>
+
+  <!-- 算法复杂度 -->
+  <g transform="translate(100, 180)">
+    <rect width="200" height="40" rx="8" fill="rgba(255,255,255,0.2)"/>
+    <text x="200" y="205" text-anchor="middle" font-family="Monaco" font-size="14" font-weight="600" fill="white">O(log n)</text>
+  </g>
+
+  <!-- 算法类型 -->
+  <text x="80" y="250" font-family="system-ui" font-size="12" font-weight="600" fill="white">分治</text>
+  <text x="140" y="250" font-family="system-ui" font-size="12" font-weight="600" fill="white">贪心</text>
+  <text x="200" y="250" font-family="system-ui" font-size="12" font-weight="600" fill="white">动态规划</text>
+  <text x="280" y="250" font-family="system-ui" font-size="12" font-weight="600" fill="white">回溯</text>
+
+  <!-- 底部信息 -->
+  <text x="200" y="280" text-anchor="middle" font-family="system-ui" font-size="16" font-weight="600" fill="white">42课时</text>
+</svg>

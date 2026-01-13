@@ -1,0 +1,9 @@
+# 软考笔记 - robots.txt
+
+User-agent: *
+Allow: /
+
+# 禁止抓取缓存和临时文件
+Disallow: /.vitepress/
+Disallow: /assets/*.js$
+Disallow: /assets/*.css$
